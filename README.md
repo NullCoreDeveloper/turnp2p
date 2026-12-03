@@ -2,7 +2,8 @@
 
 [![Views](https://komarev.com/ghpvc/?username=NullCoreDeveloper-TurnP2P&label=Views&color=007ec6&style=flat-square)](https://github.com/NullCoreDeveloper/TurnP2P)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)](LICENSE)
-#!!Данный проект неактуален!!
+
+##!!Данный проект неактуален!!
 Причина: 02.12.26 VК Закрыли анонимный вход, а ситуация еще до была осложнена шейпингом траффика со стороны вк.
 
 Опенсорсная утилита для создания виртуальных локальных сетей (L3 VPN / P2P-оверлей) между компьютерами за NAT (аналог Hamachi, Radmin VPN или ZeroTier).
